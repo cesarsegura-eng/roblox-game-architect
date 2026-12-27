@@ -89,7 +89,7 @@ jobs:
 
       # rokit rather than aftman: the aftman repository is archived. rokit is
       # drop-in and reads the existing aftman.toml (see that file's header).
-      - uses: CompeyDev/setup-rokit@v0.2.1
+      - uses: CompeyDev/setup-rokit@v0.2.2
         if: steps.check.outputs.found == 'true'
         with:
           version: v1.2.0
@@ -130,7 +130,7 @@ jobs:
         with:
           enable-cache: true
 
-      - uses: CompeyDev/setup-rokit@v0.2.1
+      - uses: CompeyDev/setup-rokit@v0.2.2
         with:
           version: v1.2.0
 
